@@ -7,7 +7,9 @@
 </p>
 
 <p align="center">
+  <!-- TODO: restore the CI badge once GitHub Actions billing is fixed and the first run is green:
   <a href="https://github.com/vali-mohammadi/invoice-overcharge-agent/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/vali-mohammadi/invoice-overcharge-agent/actions/workflows/ci.yml/badge.svg"></a>
+  -->
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
   <img alt="Claude Opus, Sonnet and Haiku 5.5" src="https://img.shields.io/badge/Claude-Opus%20%C2%B7%20Sonnet%20%C2%B7%20Haiku%205.5-D97757?logo=anthropic&logoColor=white">
