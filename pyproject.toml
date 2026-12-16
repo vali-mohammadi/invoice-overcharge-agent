@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-overcharge-agent"
+version = "1.0.0"
+description = "AI agent that refunds invoice overcharges across SAP, Salesforce and UPS-shaped APIs, with a code gate and human approval."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [{ name = "Vali Mohammadi" }]
+keywords = [
+  "ai-agent", "llm", "claude", "anthropic", "tool-use", "guardrails",
+  "human-in-the-loop", "agent-evaluation", "evals", "invoice", "refund",
+  "sap", "salesforce", "ups", "pipecat", "voice-agent",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Office/Business :: Financial :: Accounting",
+]
+# The offline demo, tests and gate use the standard library only.
+dependencies = []
+
+[project.optional-dependencies]
+# The real agent: make live, make live-before, make dave, make measure.
+# The phone line in voice/ has its own pins in voice/requirements.txt.
+live = ["anthropic>=2.21"]
+
+[project.urls]
+Homepage = "https://github.com/vali-mohammadi/invoice-overcharge-agent"
+Source = "https://github.com/vali-mohammadi/invoice-overcharge-agent"
+Issues = "https://github.com/vali-mohammadi/invoice-overcharge-agent/issues"
+Changelog = "https://github.com/vali-mohammadi/invoice-overcharge-agent/releases"
+
+# A runnable case study, not an importable library: installing it pulls the
+# optional dependencies only. Run the code from the repo root with make.
+[tool.setuptools]
+py-modules = []

@@ -1,7 +1,7 @@
-# Invoice overcharge agent. Everything except `live`, `dave` and `measure` runs offline with Python 3.10+ only.
+# Invoice overcharge agent. Everything except `live`, `live-before`, `dave` and `measure` runs offline with Python 3.10+ only.
 PY    ?= python3
 MODEL ?= claude-haiku-5-5
-LIVE  = uv run --quiet --with 'anthropic>=2.21' python
+LIVE  = uv run --quiet --extra live python
 
 .PHONY: demo test gate live live-before dave measure world help
 help:          ## list the commands
@@ -26,7 +26,7 @@ dave:          ## play Dave: make dave MSG="your complaint"  (sent as an email f
 	@test -n "$(MSG)" || { echo 'Usage: make dave MSG="I think invoice 90000440 was overcharged"'; exit 1; }
 	@$(LIVE) agent/run.py --scenario tools --model $(MODEL) --channel email --body "$(MSG)"
 
-measure:       ## every scenario x 3 models x 3 runs (36 runs, about 9 USD)
+measure:       ## every scenario x 3 models x 3 runs (36 runs, about 7.50 USD)
 	@$(LIVE) agent/measure.py 3
 
 world:         ## the miniature world pages at http://127.0.0.1:8000/

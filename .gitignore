@@ -6,3 +6,6 @@ __pycache__/
 .venv-voice/
 voice/calls/
 .DS_Store
+build/
+dist/
+*.egg-info/

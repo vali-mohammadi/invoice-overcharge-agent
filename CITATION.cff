@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Invoice Overcharge Agent"
+abstract: "An AI agent that refunds invoice overcharges across SAP, Salesforce and UPS-shaped APIs, with a code gate, human approval and a 36-run evaluation on Claude models."
+type: software
+authors:
+  - family-names: Mohammadi
+    given-names: Vali
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/vali-mohammadi/invoice-overcharge-agent"
+keywords:
+  - ai-agents
+  - guardrails
+  - agent-evaluation
+  - human-in-the-loop
+  - claude
