@@ -1,4 +1,4 @@
-# Case 01: invoice overcharge. Everything except `live`, `dave` and `measure` runs offline with Python 3.10+ only.
+# Invoice overcharge agent. Everything except `live`, `dave` and `measure` runs offline with Python 3.10+ only.
 PY    ?= python3
 MODEL ?= claude-haiku-5-5
 LIVE  = uv run --quiet --with 'anthropic>=2.21' python
