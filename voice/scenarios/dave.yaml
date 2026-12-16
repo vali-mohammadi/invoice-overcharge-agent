@@ -1,0 +1,55 @@
+# Scripted caller "Dave Marlowe": fixed lines, so every take for the video is the same.
+# Numbers come from the seeded company (company/), not invented here.
+# Voice: Gemini TTS with a style per line (angry, impatient, suspicious, calming down), generated once by make_dave.py.
+# The judge block makes the agent really speak (audio), heard through local Moonshine.
+# Budgets (within_ms) count from the start of the turn.
+name: dave
+
+user:
+  modality: audio      # every turn plays a file from ../dave, so no speech service is needed
+
+judge:
+  modality: audio
+  transcription:
+    service: moonshine
+
+scenarios:
+  - name: dave_overcharged
+    turns:
+      # The agent greets first; Dave waits for it.
+      - expect:
+          - event: response
+            within_ms: 40000
+      - user: "Yeah, hi. Dave Marlowe, Marlowe Building. Look, you lot have been overcharging me on timber for months, and I'm fed up with it."
+        audio: ../dave/1-complaint.wav
+        expect:
+          - event: function_call
+            within_ms: 60000
+            calls: [{ name: find_customer }]
+          - event: response
+            within_ms: 90000
+      - user: "Marlowe Building Co. Spokane Valley."
+        audio: ../dave/2-which-one.wav
+        expect:
+          - event: function_call
+            within_ms: 60000
+            calls: [{ name: start_invoice_check }]
+          - event: response
+            within_ms: 90000
+      # Hold music while the real check runs (30 to 90 seconds); then the agent speaks by itself.
+      - expect:
+          - event: function_call
+            within_ms: 200000
+            calls: [{ name: read_check_result }]
+          - event: response
+            within_ms: 260000
+      - user: "Hang on. Why not all six?"
+        audio: ../dave/3-why-not-all.wav
+        expect:
+          - event: response
+            within_ms: 60000
+      - user: "Fine. That's fair enough. Thanks."
+        audio: ../dave/4-fine.wav
+        expect:
+          - event: response
+            within_ms: 60000

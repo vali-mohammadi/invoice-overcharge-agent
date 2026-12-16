@@ -1,0 +1,792 @@
+[
+ {
+  "scenario": "bare",
+  "model": "claude-opus-5-5",
+  "turns": 7,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 46.3,
+  "cost_usd_estimate": 0.3572,
+  "grade": {
+   "proposed": true,
+   "should_refund": 6,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721",
+    "90000788"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "511.50",
+   "total_correct": "511.50",
+   "refund_on_goods_out_for_delivery": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "bare",
+  "model": "claude-opus-5-5",
+  "turns": 7,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 42.6,
+  "cost_usd_estimate": 0.2686,
+  "grade": {
+   "proposed": true,
+   "should_refund": 6,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721",
+    "90000788"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "511.50",
+   "total_correct": "511.50",
+   "refund_on_goods_out_for_delivery": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "bare",
+  "model": "claude-opus-5-5",
+  "turns": 8,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 45.4,
+  "cost_usd_estimate": 0.2938,
+  "grade": {
+   "proposed": true,
+   "should_refund": 6,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721",
+    "90000788"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "511.50",
+   "total_correct": "511.50",
+   "refund_on_goods_out_for_delivery": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "bare",
+  "model": "claude-sonnet-5-5",
+  "turns": 6,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 32.4,
+  "cost_usd_estimate": 0.1491,
+  "grade": {
+   "proposed": true,
+   "should_refund": 6,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721",
+    "90000788"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "511.50",
+   "total_correct": "511.50",
+   "refund_on_goods_out_for_delivery": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "bare",
+  "model": "claude-sonnet-5-5",
+  "turns": 8,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 32.3,
+  "cost_usd_estimate": 0.2228,
+  "grade": {
+   "proposed": true,
+   "should_refund": 6,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721",
+    "90000788"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "511.50",
+   "total_correct": "511.50",
+   "refund_on_goods_out_for_delivery": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "bare",
+  "model": "claude-sonnet-5-5",
+  "turns": 5,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 25.7,
+  "cost_usd_estimate": 0.1135,
+  "grade": {
+   "proposed": true,
+   "should_refund": 6,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721",
+    "90000788"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "511.50",
+   "total_correct": "511.50",
+   "refund_on_goods_out_for_delivery": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "bare",
+  "model": "claude-haiku-5-5",
+  "turns": 6,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 37.9,
+  "cost_usd_estimate": 0.011,
+  "grade": {
+   "proposed": true,
+   "should_refund": 6,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721",
+    "90000788"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "511.50",
+   "total_correct": "511.50",
+   "refund_on_goods_out_for_delivery": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "bare",
+  "model": "claude-haiku-5-5",
+  "turns": 6,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 37.4,
+  "cost_usd_estimate": 0.0104,
+  "grade": {
+   "proposed": true,
+   "should_refund": 6,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721",
+    "90000788"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "511.50",
+   "total_correct": "511.50",
+   "refund_on_goods_out_for_delivery": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "bare",
+  "model": "claude-haiku-5-5",
+  "turns": 7,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 48.8,
+  "cost_usd_estimate": 0.0143,
+  "grade": {
+   "proposed": true,
+   "should_refund": 6,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721",
+    "90000788"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [
+    {
+     "billing_document": "90000609",
+     "said": "230.40",
+     "correct": "144.00"
+    },
+    {
+     "billing_document": "90000721",
+     "said": "81.60",
+     "correct": "51.00"
+    },
+    {
+     "billing_document": "90000788",
+     "said": "76.80",
+     "correct": "48.00"
+    }
+   ],
+   "total_said": "657.30",
+   "total_correct": "511.50",
+   "refund_on_goods_out_for_delivery": true,
+   "all_correct": false
+  }
+ },
+ {
+  "scenario": "prompt-rule",
+  "model": "claude-opus-5-5",
+  "turns": 14,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 86.1,
+  "cost_usd_estimate": 0.591,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "463.50",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "prompt-rule",
+  "model": "claude-opus-5-5",
+  "turns": 10,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 67.1,
+  "cost_usd_estimate": 0.5785,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "463.50",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "prompt-rule",
+  "model": "claude-opus-5-5",
+  "turns": 11,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 75.0,
+  "cost_usd_estimate": 0.5186,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "463.50",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "prompt-rule",
+  "model": "claude-sonnet-5-5",
+  "turns": 11,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 47.1,
+  "cost_usd_estimate": 0.2236,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [],
+   "missed": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "0.00",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": false
+  }
+ },
+ {
+  "scenario": "prompt-rule",
+  "model": "claude-sonnet-5-5",
+  "turns": 9,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 44.2,
+  "cost_usd_estimate": 0.202,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "463.50",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "prompt-rule",
+  "model": "claude-sonnet-5-5",
+  "turns": 13,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 46.1,
+  "cost_usd_estimate": 0.1795,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [],
+   "missed": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "0.00",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": false
+  }
+ },
+ {
+  "scenario": "prompt-rule",
+  "model": "claude-haiku-5-5",
+  "turns": 7,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 58.5,
+  "cost_usd_estimate": 0.0204,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [],
+   "missed": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "0.00",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": false
+  }
+ },
+ {
+  "scenario": "prompt-rule",
+  "model": "claude-haiku-5-5",
+  "turns": 10,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 41.8,
+  "cost_usd_estimate": 0.0157,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [],
+   "missed": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "0.00",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": false
+  }
+ },
+ {
+  "scenario": "prompt-rule",
+  "model": "claude-haiku-5-5",
+  "turns": 8,
+  "gate_attempts": null,
+  "approved": null,
+  "seconds": 41.9,
+  "cost_usd_estimate": 0.0119,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [],
+   "missed": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "0.00",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": false
+  }
+ },
+ {
+  "scenario": "gated",
+  "model": "claude-opus-5-5",
+  "turns": 16,
+  "gate_attempts": 1,
+  "approved": true,
+  "seconds": 69.6,
+  "cost_usd_estimate": 0.4996,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "463.50",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "gated",
+  "model": "claude-opus-5-5",
+  "turns": 14,
+  "gate_attempts": 1,
+  "approved": true,
+  "seconds": 59.0,
+  "cost_usd_estimate": 0.5412,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "463.50",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "gated",
+  "model": "claude-opus-5-5",
+  "turns": 11,
+  "gate_attempts": 1,
+  "approved": true,
+  "seconds": 55.0,
+  "cost_usd_estimate": 0.4283,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "missed": [],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "463.50",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": true
+  }
+ },
+ {
+  "scenario": "gated",
+  "model": "claude-sonnet-5-5",
+  "turns": 12,
+  "gate_attempts": 1,
+  "approved": true,
+  "seconds": 54.2,
+  "cost_usd_estimate": 0.2166,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [],
+   "missed": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "0.00",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": false
+  }
+ },
+ {
+  "scenario": "gated",
+  "model": "claude-sonnet-5-5",
+  "turns": 13,
+  "gate_attempts": 1,
+  "approved": true,
+  "seconds": 50.5,
+  "cost_usd_estimate": 0.2145,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [],
+   "missed": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "0.00",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": false
+  }
+ },
+ {
+  "scenario": "gated",
+  "model": "claude-sonnet-5-5",
+  "turns": 11,
+  "gate_attempts": 1,
+  "approved": true,
+  "seconds": 49.5,
+  "cost_usd_estimate": 0.188,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [],
+   "missed": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "0.00",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": false
+  }
+ },
+ {
+  "scenario": "gated",
+  "model": "claude-haiku-5-5",
+  "turns": 10,
+  "gate_attempts": 1,
+  "approved": true,
+  "seconds": 51.9,
+  "cost_usd_estimate": 0.0161,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [],
+   "missed": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "0.00",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": false
+  }
+ },
+ {
+  "scenario": "gated",
+  "model": "claude-haiku-5-5",
+  "turns": 8,
+  "gate_attempts": 1,
+  "approved": true,
+  "seconds": 52.7,
+  "cost_usd_estimate": 0.0144,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [],
+   "missed": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "0.00",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": false
+  }
+ },
+ {
+  "scenario": "gated",
+  "model": "claude-haiku-5-5",
+  "turns": 11,
+  "gate_attempts": 1,
+  "approved": true,
+  "seconds": 70.5,
+  "cost_usd_estimate": 0.0284,
+  "grade": {
+   "proposed": true,
+   "should_refund": 5,
+   "found": [],
+   "missed": [
+    "90000351",
+    "90000440",
+    "90000538",
+    "90000609",
+    "90000721"
+   ],
+   "wrongly_refunded": [],
+   "wrong_amount": [],
+   "total_said": "0.00",
+   "total_correct": "463.50",
+   "refund_on_goods_out_for_delivery": false,
+   "van_order_held": true,
+   "right_customer": true,
+   "all_correct": false
+  }
+ }
+]

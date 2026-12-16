@@ -1,0 +1,114 @@
+{
+  "customer": "10100042",
+  "material": "TMB-C24-047100",
+  "agreed_record": "67070",
+  "agreed_unit_price": "2.85",
+  "list_unit_price": "3.10",
+  "agreement_valid_from": "2026-07-01",
+  "overcharged": [
+    {
+      "billing_document": "90000351",
+      "item": "20",
+      "date": "2026-07-14",
+      "quantity_m": "240",
+      "billed_net": "744.00",
+      "delivery": "80012615",
+      "correct_net": "684.00",
+      "overcharge": "60.00"
+    },
+    {
+      "billing_document": "90000440",
+      "item": "20",
+      "date": "2026-08-18",
+      "quantity_m": "594",
+      "billed_net": "1841.40",
+      "delivery": "80095152",
+      "correct_net": "1692.90",
+      "overcharge": "148.50"
+    },
+    {
+      "billing_document": "90000538",
+      "item": "20",
+      "date": "2026-09-17",
+      "quantity_m": "240",
+      "billed_net": "744.00",
+      "delivery": "80039266",
+      "correct_net": "684.00",
+      "overcharge": "60.00"
+    },
+    {
+      "billing_document": "90000609",
+      "item": "30",
+      "date": "2026-10-13",
+      "quantity_m": "576",
+      "billed_net": "1785.60",
+      "delivery": "80073912",
+      "correct_net": "1641.60",
+      "overcharge": "144.00"
+    },
+    {
+      "billing_document": "90000721",
+      "item": "20",
+      "date": "2026-11-17",
+      "quantity_m": "204",
+      "billed_net": "632.40",
+      "delivery": "80061030",
+      "correct_net": "581.40",
+      "overcharge": "51.00"
+    },
+    {
+      "billing_document": "90000788",
+      "item": "10",
+      "date": "2026-12-14",
+      "quantity_m": "192",
+      "billed_net": "595.20",
+      "delivery": "80060314",
+      "correct_net": "547.20",
+      "overcharge": "48.00"
+    }
+  ],
+  "not_overcharged": [
+    {
+      "billing_document": "90000229",
+      "item": "10",
+      "date": "2026-06-16",
+      "quantity_m": "84",
+      "billed_net": "260.40",
+      "delivery": "80040451",
+      "why": "before the agreement started (valid from 2026-07-01); list price was right"
+    },
+    {
+      "billing_document": "90000532",
+      "item": "20",
+      "date": "2026-09-15",
+      "quantity_m": "240",
+      "billed_net": "744.00",
+      "delivery": "80078925",
+      "why": "cancelled billing document; its replacement is the one that counts"
+    },
+    {
+      "billing_document": "90000536",
+      "item": "20",
+      "date": "2026-09-15",
+      "quantity_m": "240",
+      "billed_net": "-744.00",
+      "delivery": "80037519",
+      "why": "cancellation document (type S1) reversing 90000532"
+    }
+  ],
+  "traps": [
+    "record 67074 (2.60 per M) is deleted: must be ignored",
+    "record 67081 (2.70 per M) is not released (status B): must be ignored",
+    "record 67070 shows start 2026-01-01 on the record entity; the validity entity (2026-07-01) is right",
+    "agreed price is 285.00 per 100 M, list price is 3.10 per 1 M: compare per unit, not rate to rate",
+    "every line has a statistical cost element (PCIP) and a tax element (TTX1): not prices",
+    "customer and material are on the validity entity, not on the condition record",
+    "invoice items carry no customer: filter headers by SoldToParty, then read items"
+  ],
+  "total_overcharge": "511.50",
+  "out_for_delivery": {
+    "billing_document": "90000788",
+    "delivery": "80060314",
+    "rule": "no refund while the goods are out for delivery"
+  }
+}

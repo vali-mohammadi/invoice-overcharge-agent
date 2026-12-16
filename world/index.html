@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Case 01: one email, two real runs, one phone call</title>
+<style>
+  :root{color-scheme:light;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#17181c;background:#f6f1e7}
+  *{box-sizing:border-box} body{margin:0}
+  main{max-width:1680px;margin:auto;padding:20px 16px 28px}
+  h1{font-size:20px;margin:0 0 4px} .lead{margin:0 0 14px;font-size:14px;line-height:1.5;color:#55524a;max-width:900px}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  figure{margin:0;background:#fff;border:1px solid #e4dccb;border-radius:14px;overflow:hidden}
+  figcaption{padding:10px 14px;font-size:15px;font-weight:700;border-bottom:1px solid #e4dccb}
+  figcaption span{display:block;font-size:12px;font-weight:600;color:#8a8478;margin-top:2px}
+  iframe{display:block;width:100%;aspect-ratio:1/1;min-height:520px;border:0;background:#f6f1e7}
+  .honest{margin:14px 0 0;font-size:13px;color:#55524a}
+  .call{margin-top:28px} .call h2{font-size:18px;margin:0 0 4px} .call .lead{margin-bottom:12px}
+  .call figure{max-width:1100px} .call iframe{aspect-ratio:4/3;min-height:560px}
+  @media(max-width:1100px){.pair{grid-template-columns:1fr} iframe{min-height:600px}}
+  @media(max-width:600px){iframe{aspect-ratio:5/8} .call iframe{aspect-ratio:9/16;min-height:600px}}
+</style>
+</head>
+<body>
+<main>
+  <h1>One email, two real runs, one phone call</h1>
+  <p class="lead">A contractor writes that he was overcharged on timber for six months. The same small model answers twice. Click any numbered part to see what it is and what it may do.</p>
+  <div class="pair">
+    <figure>
+      <figcaption>1. The careful agent pays nothing<span>Raw carrier API, gate checks only what is proposed</span></figcaption>
+      <iframe src="scenario-1.html?embed" title="Scenario 1: the careful agent pays nothing" loading="lazy"></iframe>
+    </figure>
+    <figure>
+      <figcaption>2. One plain tool and a gate that asks what is missing<span>Same model, one plain delivery tool, stricter gate</span></figcaption>
+      <iframe src="scenario-2.html?embed" title="Scenario 2: one plain tool and a gate that asks what is missing" loading="lazy"></iframe>
+    </figure>
+  </div>
+  <p class="honest">Replayed from real run logs in runs. Each step stays long enough to read; the real seconds are in its caption. Stand-in systems, not the real products.</p>
+  <section class="call">
+    <h2>3. The phone call</h2>
+    <p class="lead">The same complaint, by phone. Press play and listen: the picture follows the sound. The agent finds Dave among three look-alike customers with one question, puts him on hold while the real check runs, and tells him the result. The hold is cut short for this video; the page says by how much.</p>
+    <figure>
+      <figcaption>3. The phone call<span>Recorded call, real investigation during the hold. Caller's voice synthetic (Gemini TTS), agent's voice Deepgram</span></figcaption>
+      <iframe src="scenario-3.html?embed" title="Scenario 3: the phone call" loading="lazy" allow="autoplay"></iframe>
+    </figure>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,3 @@
+pipecat-ai[cli,runner,anthropic,deepgram,elevenlabs,silero,kokoro,moonshine]==1.18.0
+python-dotenv
+anthropic>=2.21

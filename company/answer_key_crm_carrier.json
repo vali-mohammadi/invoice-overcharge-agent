@@ -1,0 +1,80 @@
+{
+  "story_customer": {
+    "sap_customer_number": "10100042",
+    "salesforce_account_id": "0015e00000pEiWtAAK",
+    "account_name": "Marlowe Building Co",
+    "contact_id": "0035e00000uDLRhAAO",
+    "contact_name": "Dave Marlowe",
+    "contact_email": "dave.marlowe@example.com",
+    "open_case_id": "5005e00000ZRxinAAD",
+    "open_case_number": "00001027",
+    "open_case_subject": "Overcharged on C24 timber 47x100 for months"
+  },
+  "look_alike_accounts": [
+    {
+      "account_id": "0015e00000X0ifnAAB",
+      "name": "Marlowe Builders LLC",
+      "sap_customer_number": "10100009",
+      "billing_city": "Spokane Valley",
+      "contact_email": "david.marlowe@example.com",
+      "why": "name differs by one word; its contact David Marlowe is a different person; other SAP number"
+    },
+    {
+      "account_id": "0015e00000pF5tUAAS",
+      "name": "Marlow Building Company",
+      "sap_customer_number": "10100030",
+      "billing_city": "Coeur d'Alene",
+      "contact_email": "dan.marlow@example.com",
+      "why": "name differs by one letter; other city and other SAP number"
+    }
+  ],
+  "out_for_delivery_shipment": {
+    "delivery": "80060314",
+    "tracking_number": "1ZR4T7K20365846786",
+    "status_code": "021",
+    "status_type": "I",
+    "status_description": "Out For Delivery Today",
+    "scheduled_delivery_date": "20261216",
+    "note": "status type I (in transit) and status code 021 (out for delivery): classify by the code"
+  },
+  "other_in_transit": [
+    {
+      "delivery": "80068726",
+      "tracking_number": "1ZR4T7K20371111469",
+      "status_code": "005"
+    },
+    {
+      "delivery": "80064194",
+      "tracking_number": "1ZR4T7K20383415234",
+      "status_code": "005"
+    },
+    {
+      "delivery": "80045857",
+      "tracking_number": "1ZR4T7K20348415130",
+      "status_code": "005"
+    }
+  ],
+  "exception_shipments": [
+    {
+      "delivery": "80017480",
+      "tracking_number": "1ZR4T7K20358849439",
+      "status_code": "013"
+    },
+    {
+      "delivery": "80035742",
+      "tracking_number": "1ZR4T7K20315310939",
+      "status_code": "029"
+    }
+  ],
+  "mess": {
+    "sap_number_with_leading_zeros": [
+      "0010100006",
+      "0010100017",
+      "0010100040"
+    ],
+    "sap_number_missing": [
+      "Prairie Wind Construction",
+      "Riverbend Hardware & Rental"
+    ]
+  }
+}
