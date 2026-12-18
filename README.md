@@ -3,13 +3,15 @@
 <p align="center">
   <b>An AI agent that refunds an overcharged customer across SAP, Salesforce and UPS.<br>
   Code checks every refund. A person approves it.</b><br>
-  <sub>The first version refunded $0.00 of the $463.50 owed, and every check passed. This repo shows why and how it was fixed.</sub>
+  <sub>The first version refunded $0.00 of the $463.50 owed, and every guardrail passed. Only an AI agent eval against an answer key caught the silent failure. This repo shows why and how it was fixed.</sub><br><br>
+  <a href="https://www.youtube.com/watch?v=BMrzdBiciMw"><b>▶ Watch the 2-minute walkthrough on YouTube</b></a>
 </p>
 
 <p align="center">
   <!-- TODO: restore the CI badge once GitHub Actions billing is fixed and the first run is green:
   <a href="https://github.com/vali-mohammadi/invoice-overcharge-agent/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/vali-mohammadi/invoice-overcharge-agent/actions/workflows/ci.yml/badge.svg"></a>
   -->
+  <a href="https://www.youtube.com/watch?v=BMrzdBiciMw"><img alt="Watch on YouTube" src="https://img.shields.io/badge/YouTube-watch%20the%20case-FF0000?logo=youtube&logoColor=white"></a>
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
   <img alt="Claude Opus, Sonnet and Haiku 5.5" src="https://img.shields.io/badge/Claude-Opus%20%C2%B7%20Sonnet%20%C2%B7%20Haiku%205.5-D97757?logo=anthropic&logoColor=white">
